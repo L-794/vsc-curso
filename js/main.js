@@ -11,7 +11,7 @@ let res = sumar(numeroA, numeroB);
 console.log("El resultado de sumar " + numeroA + "y " + numeroB + "es: " + res)    
 Math.floor
 function saludo(nombre) {
-    print (nombre)
+    print ("que miras" + nombre)
 }
 
 saludo (Andres)
